@@ -1,0 +1,15 @@
+# Feature status
+- Website chat: included
+- Android chat starter: included
+- Login screen: demo only, not secure account authentication
+- Text AI: included; API key optional for demo mode
+- Image understanding: included; requires API key
+- 50 images/day: included; in-memory quota
+- Per-image size: 20 MB default
+- AI image generation: included; requires image API access
+- Word/PPT generation: included
+- Multiple file ZIP download: included
+- Persistent history and production auth: future work
+- Whole-laptop unrestricted control: intentionally excluded
+- Permission-based desktop helper: future work
+- Exam study/mock-test tools: future work; no autonomous real-exam completion
